@@ -563,6 +563,20 @@ h3 {
   padding-bottom: 28px;
   border-bottom: 1px solid var(--line);
 }
+.notes-article-cover {
+  margin: 28px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--soft);
+}
+.notes-article-cover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 15 / 8;
+  object-fit: cover;
+}
 .notes-article-header h1 {
   margin-top: 17px;
   font-size: clamp(34px, 5vw, 50px);
