@@ -405,6 +405,87 @@ h3 {
   font-size: 16px;
   color: var(--muted);
 }
+.notes-section {
+  border-top: 1px solid var(--line);
+}
+.notes-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: -10px 0 26px;
+  padding: 20px 22px;
+  background: var(--soft);
+  border-left: 3px solid var(--lime);
+  border-radius: 0 10px 10px 0;
+}
+.notes-intro > p {
+  max-width: 690px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.notes-editorial-label {
+  color: var(--ink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  max-width: 235px;
+}
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.note-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 290px;
+  padding: 27px 26px 21px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: white;
+}
+.note-card .eyebrow {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+}
+.note-card h3 {
+  margin-top: 22px;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+.note-card > p:not(.eyebrow) {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.note-card > a {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 18px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.note-card > a span {
+  color: var(--lime);
+  font-size: 17px;
+}
+.notes-disclosure {
+  margin-top: 21px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
 .service-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1865,6 +1946,15 @@ h3 {
   color: var(--ink);
   font-weight: 700;
 }
+@media (min-width: 761px) and (max-width: 1050px) {
+  .notes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .notes-intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
 @media (max-width: 760px) {
   .hero-messages {
     max-width: 34rem;
@@ -1882,5 +1972,22 @@ h3 {
     border-radius: 8px;
     line-height: 1.65;
     text-wrap: balance;
+  }
+  .notes-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .note-card {
+    min-height: 0;
+    padding: 23px 20px 18px;
+  }
+  .note-card h3 {
+    font-size: 21px;
+  }
+  .notes-intro {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 0;
+    padding: 17px;
   }
 }
