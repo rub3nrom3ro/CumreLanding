@@ -405,9 +405,6 @@ h3 {
   font-size: 16px;
   color: var(--muted);
 }
-.notes-section {
-  border-top: 1px solid var(--line);
-}
 .notes-intro {
   display: flex;
   align-items: center;
@@ -457,6 +454,13 @@ h3 {
   font-weight: 600;
   letter-spacing: -0.5px;
 }
+.note-card h2 {
+  margin-top: 22px;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+}
 .note-card > p:not(.eyebrow) {
   margin-top: 13px;
   color: var(--muted);
@@ -482,6 +486,63 @@ h3 {
 }
 .notes-disclosure {
   margin-top: 21px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.notes-page {
+  min-height: 100vh;
+  background: var(--soft);
+}
+.notes-page-main {
+  width: min(1120px, calc(100% - 48px));
+  margin-inline: auto;
+  padding-block: 42px 60px;
+}
+.notes-page-header {
+  max-width: 750px;
+  margin-bottom: 38px;
+}
+.notes-back-link {
+  display: inline-flex;
+  margin-bottom: 34px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.notes-page-header h1 {
+  margin-top: 15px;
+  font-size: clamp(42px, 6vw, 68px);
+  font-weight: 550;
+  letter-spacing: -2px;
+  line-height: 1.05;
+}
+.notes-page-header h1 span {
+  color: #5f797b;
+  font-weight: 400;
+}
+.notes-page-description {
+  max-width: 660px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 17px;
+}
+.notes-page .note-card {
+  background: var(--paper);
+}
+.note-meta {
+  margin-top: auto;
+  padding-top: 20px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.note-card .note-meta + a {
+  margin-top: 8px;
+}
+.notes-page-disclosure {
+  max-width: 900px;
+  margin-top: 24px;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.7;
@@ -808,6 +869,19 @@ h3 {
   }
 }
 @media (max-width: 760px) {
+  .notes-page-main {
+    width: calc(100% - 32px);
+    padding-block: 24px 40px;
+  }
+  .notes-page-header {
+    margin-bottom: 26px;
+  }
+  .notes-back-link {
+    margin-bottom: 25px;
+  }
+  .notes-page-description {
+    font-size: 15px;
+  }
   html {
     scroll-padding-top: 135px;
   }
